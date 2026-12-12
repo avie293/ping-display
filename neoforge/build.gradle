@@ -20,5 +20,5 @@ neoForge {
 }
 
 dependencies {
-	implementation "cc.avie.tabbylib:tabbylib-neoforge:${tabbylib_version}"
+	implementation "cc.avie.tabbylib:tabbylib-neoforge:${tabbylib_neoforge_version}"
 }

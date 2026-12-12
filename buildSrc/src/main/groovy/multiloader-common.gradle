@@ -63,7 +63,8 @@ processResources {
 		minecraft_version: minecraft_version,
 		neoforge_version : neoforge_version,
 		loader_version   : fabric_loader_version,
-		tabbylib_version : tabbylib_version
+		tabbylib_version : tabbylib_version,
+		tabbylib_neoforge_version: tabbylib_neoforge_version
 	]
 	inputs.properties properties
 

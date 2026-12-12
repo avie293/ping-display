@@ -32,7 +32,6 @@ side = "CLIENT"
 [[dependencies.${neoforge_mod_id}]]
 modId = "tabbylib"
 type = "required"
-# TabbyLib 3.0.0 crashes on NeoForge when joining a world, 3.0.1 was only released for NeoForge
-versionRange = "[3.0.1,)"
+versionRange = "[${tabbylib_neoforge_version},)"
 ordering = "AFTER"
 side = "CLIENT"
