@@ -4,6 +4,17 @@
 
 |         | Fabric | NeoForge |
 |---------|--------|----------|
+| 26.4    | Yes    | Yes      |
+
+### Changed
+- Updated to Minecraft 26.4
+- TabbyLib 3.0.0 or newer is now required on Fabric, 3.0.1 or newer on NeoForge
+- Fabric Loader 0.20.1 or newer and NeoForge 26.4.0.21-beta or newer are now required
+
+## 2.0.0 - 2026-11-13
+
+|         | Fabric | NeoForge |
+|---------|--------|----------|
 | 26.3    | Yes    | Yes      |
 
 ### Changed
